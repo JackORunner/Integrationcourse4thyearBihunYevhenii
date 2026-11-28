@@ -1,0 +1,22 @@
+# secrets and local configuration
+.env
+**/secrets/*
+!**/secrets/*.example
+!**/secrets/README.md
+
+# data and model artifacts
+*.csv
+*.parquet
+artifacts/
+
+# Python and tooling
+.venv/
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.idea/
+.vscode/
+
+# documents never belong here
+*.docx
+*.pdf
